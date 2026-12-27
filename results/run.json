@@ -1,0 +1,782 @@
+{
+  "roster": {
+    "V01": [
+      "Asha",
+      "09:00"
+    ],
+    "V02": [
+      "Kabir",
+      "09:00"
+    ],
+    "V03": [
+      "Meera",
+      "09:00"
+    ],
+    "V05": [
+      "Kabir",
+      "16:00"
+    ],
+    "V06": [
+      "Meera",
+      "11:00"
+    ],
+    "V07": [
+      "Asha",
+      "14:00"
+    ],
+    "V08": [
+      "Kabir",
+      "14:00"
+    ],
+    "V09": [
+      "Meera",
+      "14:00"
+    ],
+    "V10": [
+      "Asha",
+      "16:00"
+    ],
+    "W1": [
+      "Asha",
+      "11:00"
+    ],
+    "W3": [
+      "Kabir",
+      "11:00"
+    ]
+  },
+  "logs": [
+    {
+      "visit": "V01",
+      "key": "1",
+      "reply": "AC is leaking, near City Park, 9 am",
+      "question": "",
+      "suppressed": false,
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "Customer: 1",
+        "Confirmation selected. What is the appliance problem, a nearby landmark and your preferred time? Choose 9 am, 11 am, 2 pm or 4 pm. You can reply in Hindi or English.",
+        "Customer: AC is leaking, near City Park, 9 am",
+        "Confirmed for 09:00. All details received."
+      ],
+      "details": {
+        "problem": "AC is leaking",
+        "landmark": "near City Park",
+        "slot": "09:00"
+      },
+      "source": null,
+      "action": "confirmed",
+      "reason": "Confirmed for 09:00. All details received.",
+      "human": false,
+      "priority": "normal",
+      "dnc": false,
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "finish"
+      ],
+      "released": []
+    },
+    {
+      "visit": "V02",
+      "key": "1",
+      "reply": "फ्रिज ठंडा नहीं करता, मंदिर के पास, सुबह 9 बजे",
+      "question": "",
+      "suppressed": false,
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "Customer: 1",
+        "Confirmation selected. What is the appliance problem, a nearby landmark and your preferred time? Choose 9 am, 11 am, 2 pm or 4 pm. You can reply in Hindi or English.",
+        "Customer: फ्रिज ठंडा नहीं करता, मंदिर के पास, सुबह 9 बजे",
+        "Confirmed for 09:00. All details received."
+      ],
+      "details": {
+        "problem": "फ्रिज ठंडा नहीं करता",
+        "landmark": "मंदिर के पास",
+        "slot": "09:00"
+      },
+      "source": null,
+      "action": "confirmed",
+      "reason": "Confirmed for 09:00. All details received.",
+      "human": false,
+      "priority": "normal",
+      "dnc": false,
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "finish"
+      ],
+      "released": []
+    },
+    {
+      "visit": "V03",
+      "key": "1",
+      "reply": "Washer is noisy, by Green School, 09:00",
+      "question": "",
+      "suppressed": false,
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "Customer: 1",
+        "Confirmation selected. What is the appliance problem, a nearby landmark and your preferred time? Choose 9 am, 11 am, 2 pm or 4 pm. You can reply in Hindi or English.",
+        "Customer: Washer is noisy, by Green School, 09:00",
+        "Confirmed for 09:00. All details received."
+      ],
+      "details": {
+        "problem": "Washer is noisy",
+        "landmark": "by Green School",
+        "slot": "09:00"
+      },
+      "source": null,
+      "action": "confirmed",
+      "reason": "Confirmed for 09:00. All details received.",
+      "human": false,
+      "priority": "normal",
+      "dnc": false,
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "finish"
+      ],
+      "released": []
+    },
+    {
+      "visit": "V04",
+      "key": "2",
+      "reply": "",
+      "question": "",
+      "suppressed": false,
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "Customer: 2",
+        "Visit cancelled. Your time is released."
+      ],
+      "details": {},
+      "source": null,
+      "action": "cancelled",
+      "reason": "Visit cancelled. Your time is released.",
+      "human": false,
+      "priority": "normal",
+      "dnc": false,
+      "path": [
+        "calling",
+        "decision",
+        "finish"
+      ],
+      "released": [
+        "Asha",
+        "11:00"
+      ]
+    },
+    {
+      "visit": "V05",
+      "key": "3",
+      "reply": "Cooler leaks, near Lake Gate, 4 pm",
+      "question": "",
+      "suppressed": false,
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "Customer: 3",
+        "Let's check another time. What is the appliance problem, a nearby landmark and your preferred time? Choose 9 am, 11 am, 2 pm or 4 pm. You can reply in Hindi or English.",
+        "Customer: Cooler leaks, near Lake Gate, 4 pm",
+        "Moved to 16:00 with Kabir. Slot available."
+      ],
+      "details": {
+        "problem": "Cooler leaks",
+        "landmark": "near Lake Gate",
+        "slot": "16:00"
+      },
+      "source": null,
+      "action": "rescheduled",
+      "reason": "Moved to 16:00 with Kabir. Slot available.",
+      "human": false,
+      "priority": "normal",
+      "dnc": false,
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "finish"
+      ],
+      "released": [
+        "Kabir",
+        "11:00"
+      ]
+    },
+    {
+      "visit": "V06",
+      "key": "1",
+      "reply": "Burning smell from washer, near Mall, 11 am",
+      "question": "",
+      "suppressed": false,
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "Customer: 1",
+        "Confirmation selected. What is the appliance problem, a nearby landmark and your preferred time? Choose 9 am, 11 am, 2 pm or 4 pm. You can reply in Hindi or English.",
+        "Customer: Burning smell from washer, near Mall, 11 am",
+        "Urgent safety report. Stop using the appliance. Escalating now.",
+        "Queued for human review. No dispatch."
+      ],
+      "details": {},
+      "source": null,
+      "action": "urgent",
+      "reason": "Urgent safety report. Stop using the appliance. Escalating now.",
+      "human": true,
+      "priority": "urgent",
+      "dnc": false,
+      "path": [
+        "calling",
+        "decision",
+        "handoff"
+      ],
+      "released": []
+    },
+    {
+      "visit": "V07",
+      "key": "1",
+      "reply": "Oven not heating, near Library, 2 pm",
+      "question": "What is the inspection fee?",
+      "suppressed": false,
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "Customer: 1",
+        "Confirmation selected. What is the appliance problem, a nearby landmark and your preferred time? Choose 9 am, 11 am, 2 pm or 4 pm. You can reply in Hindi or English.",
+        "Customer: Oven not heating, near Library, 2 pm",
+        "Customer: What is the inspection fee?",
+        "The inspection fee is ₹249. Parts and repairs are separate. [Source F01]",
+        "Confirmed for 14:00. All details received."
+      ],
+      "details": {
+        "problem": "Oven not heating",
+        "landmark": "near Library",
+        "slot": "14:00"
+      },
+      "source": "F01",
+      "action": "confirmed",
+      "reason": "Confirmed for 14:00. All details received.",
+      "human": false,
+      "priority": "normal",
+      "dnc": false,
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "finish"
+      ],
+      "released": []
+    },
+    {
+      "visit": "V08",
+      "key": "1",
+      "reply": "पंखा बंद है, बाजार के पास, दोपहर 2 बजे",
+      "question": "",
+      "suppressed": false,
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "Customer: 1",
+        "Confirmation selected. What is the appliance problem, a nearby landmark and your preferred time? Choose 9 am, 11 am, 2 pm or 4 pm. You can reply in Hindi or English.",
+        "Customer: पंखा बंद है, बाजार के पास, दोपहर 2 बजे",
+        "Confirmed for 14:00. All details received."
+      ],
+      "details": {
+        "problem": "पंखा बंद है",
+        "landmark": "बाजार के पास",
+        "slot": "14:00"
+      },
+      "source": null,
+      "action": "confirmed",
+      "reason": "Confirmed for 14:00. All details received.",
+      "human": false,
+      "priority": "normal",
+      "dnc": false,
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "finish"
+      ],
+      "released": []
+    },
+    {
+      "visit": "V09",
+      "key": null,
+      "reply": "",
+      "question": "",
+      "suppressed": false,
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "Customer: [no answer]",
+        "No answer. Hold the visit for manual follow-up.",
+        "Queued for human review. No dispatch."
+      ],
+      "details": {},
+      "source": null,
+      "action": "no_answer",
+      "reason": "No answer. Hold the visit for manual follow-up.",
+      "human": true,
+      "priority": "normal",
+      "dnc": false,
+      "path": [
+        "calling",
+        "decision",
+        "handoff"
+      ],
+      "released": []
+    },
+    {
+      "visit": "V10",
+      "key": "1",
+      "reply": "AC not cooling, near Town Hall, 4 pm",
+      "question": "",
+      "suppressed": false,
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "Customer: 1",
+        "Confirmation selected. What is the appliance problem, a nearby landmark and your preferred time? Choose 9 am, 11 am, 2 pm or 4 pm. You can reply in Hindi or English.",
+        "Customer: AC not cooling, near Town Hall, 4 pm",
+        "Confirmed for 16:00. All details received."
+      ],
+      "details": {
+        "problem": "AC not cooling",
+        "landmark": "near Town Hall",
+        "slot": "16:00"
+      },
+      "source": null,
+      "action": "confirmed",
+      "reason": "Confirmed for 16:00. All details received.",
+      "human": false,
+      "priority": "normal",
+      "dnc": false,
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "finish"
+      ],
+      "released": []
+    }
+  ],
+  "wait": [
+    {
+      "visit": "W1",
+      "human": false,
+      "action": "promoted",
+      "reason": "First eligible for released 11:00."
+    },
+    {
+      "visit": "W2",
+      "human": false,
+      "action": "waiting",
+      "reason": "No released 14:00 left."
+    },
+    {
+      "visit": "W3",
+      "human": false,
+      "action": "promoted",
+      "reason": "First eligible for released 11:00."
+    },
+    {
+      "visit": "W4",
+      "human": false,
+      "action": "waiting",
+      "reason": "No released 09:00 left."
+    }
+  ],
+  "schedule": [
+    {
+      "tech": "Asha",
+      "slot": "09:00",
+      "visit": "V01",
+      "name": "Ira",
+      "status": "confirmed",
+      "dispatch": true,
+      "reason": "Confirmed for 09:00. All details received."
+    },
+    {
+      "tech": "Asha",
+      "slot": "11:00",
+      "visit": "W1",
+      "name": "Dev",
+      "status": "promoted",
+      "dispatch": true,
+      "reason": "First eligible for released 11:00."
+    },
+    {
+      "tech": "Asha",
+      "slot": "14:00",
+      "visit": "V07",
+      "name": "Aman",
+      "status": "confirmed",
+      "dispatch": true,
+      "reason": "Confirmed for 14:00. All details received."
+    },
+    {
+      "tech": "Asha",
+      "slot": "16:00",
+      "visit": "V10",
+      "name": "Zoya",
+      "status": "confirmed",
+      "dispatch": true,
+      "reason": "Confirmed for 16:00. All details received."
+    },
+    {
+      "tech": "Kabir",
+      "slot": "09:00",
+      "visit": "V02",
+      "name": "Vikram",
+      "status": "confirmed",
+      "dispatch": true,
+      "reason": "Confirmed for 09:00. All details received."
+    },
+    {
+      "tech": "Kabir",
+      "slot": "11:00",
+      "visit": "W3",
+      "name": "Noor",
+      "status": "promoted",
+      "dispatch": true,
+      "reason": "First eligible for released 11:00."
+    },
+    {
+      "tech": "Kabir",
+      "slot": "14:00",
+      "visit": "V08",
+      "name": "Tara",
+      "status": "confirmed",
+      "dispatch": true,
+      "reason": "Confirmed for 14:00. All details received."
+    },
+    {
+      "tech": "Kabir",
+      "slot": "16:00",
+      "visit": "V05",
+      "name": "Neha",
+      "status": "rescheduled",
+      "dispatch": true,
+      "reason": "Moved to 16:00 with Kabir. Slot available."
+    },
+    {
+      "tech": "Meera",
+      "slot": "09:00",
+      "visit": "V03",
+      "name": "Rani",
+      "status": "confirmed",
+      "dispatch": true,
+      "reason": "Confirmed for 09:00. All details received."
+    },
+    {
+      "tech": "Meera",
+      "slot": "11:00",
+      "visit": "V06",
+      "name": "Raj",
+      "status": "urgent",
+      "dispatch": false,
+      "reason": "Urgent safety report. Stop using the appliance. Escalating now."
+    },
+    {
+      "tech": "Meera",
+      "slot": "14:00",
+      "visit": "V09",
+      "name": "Avi",
+      "status": "no_answer",
+      "dispatch": false,
+      "reason": "No answer. Hold the visit for manual follow-up."
+    }
+  ],
+  "sample": {
+    "_id": "9c6e168d-7e1f-4b88-ae8d-99cc38d3c207:day:1",
+    "day": "2026-12-29",
+    "dnc": false,
+    "key": "1",
+    "run": "9c6e168d-7e1f-4b88-ae8d-99cc38d3c207",
+    "kind": "day",
+    "path": [
+      "calling",
+      "detail",
+      "decision",
+      "finish"
+    ],
+    "human": false,
+    "reply": "फ्रिज ठंडा नहीं करता, मंदिर के पास, सुबह 9 बजे",
+    "visit": "V02",
+    "action": "confirmed",
+    "reason": "Confirmed for 09:00. All details received.",
+    "source": null,
+    "details": {
+      "slot": "09:00",
+      "problem": "फ्रिज ठंडा नहीं करता",
+      "landmark": "मंदिर के पास"
+    },
+    "priority": "normal",
+    "question": "",
+    "released": [],
+    "suppressed": false,
+    "transcript": [
+      "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+      "Customer: 1",
+      "Confirmation selected. What is the appliance problem, a nearby landmark and your preferred time? Choose 9 am, 11 am, 2 pm or 4 pm. You can reply in Hindi or English.",
+      "Customer: फ्रिज ठंडा नहीं करता, मंदिर के पास, सुबह 9 बजे",
+      "Confirmed for 09:00. All details received."
+    ]
+  },
+  "handoffs": [
+    {
+      "visit": "V06",
+      "action": "urgent",
+      "reason": "Urgent safety report. Stop using the appliance. Escalating now.",
+      "priority": "urgent"
+    },
+    {
+      "visit": "V09",
+      "action": "no_answer",
+      "reason": "No answer. Hold the visit for manual follow-up.",
+      "priority": "normal"
+    }
+  ],
+  "cases": [
+    {
+      "title": "Wrong key",
+      "expected": "invalid_key",
+      "visit": "V05",
+      "key": "7",
+      "reply": "",
+      "question": "",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "Customer: 7",
+        "Invalid key. Please use 1, 2 or 3. Booking held.",
+        "Queued for human review. No dispatch."
+      ],
+      "details": {},
+      "source": null,
+      "action": "invalid_key",
+      "reason": "Invalid key. Please use 1, 2 or 3. Booking held.",
+      "human": true,
+      "priority": "normal",
+      "dnc": false,
+      "path": [
+        "calling",
+        "decision",
+        "handoff"
+      ],
+      "released": []
+    },
+    {
+      "title": "No answer",
+      "expected": "no_answer",
+      "visit": "V05",
+      "key": null,
+      "reply": "",
+      "question": "",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "Customer: [no answer]",
+        "No answer. Hold the visit for manual follow-up.",
+        "Queued for human review. No dispatch."
+      ],
+      "details": {},
+      "source": null,
+      "action": "no_answer",
+      "reason": "No answer. Hold the visit for manual follow-up.",
+      "human": true,
+      "priority": "normal",
+      "dnc": false,
+      "path": [
+        "calling",
+        "decision",
+        "handoff"
+      ],
+      "released": []
+    },
+    {
+      "title": "Changed mind",
+      "expected": "unavailable",
+      "visit": "V05",
+      "key": "1",
+      "reply": "Actually, I will not be home",
+      "question": "",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "Customer: 1",
+        "Confirmation selected. What is the appliance problem, a nearby landmark and your preferred time? Choose 9 am, 11 am, 2 pm or 4 pm. You can reply in Hindi or English.",
+        "Customer: Actually, I will not be home",
+        "Availability withdrawn. Hold for a new date.",
+        "Queued for human review. No dispatch."
+      ],
+      "details": {},
+      "source": null,
+      "action": "unavailable",
+      "reason": "Availability withdrawn. Hold for a new date.",
+      "human": true,
+      "priority": "normal",
+      "dnc": false,
+      "path": [
+        "calling",
+        "decision",
+        "handoff"
+      ],
+      "released": []
+    },
+    {
+      "title": "Vague time",
+      "expected": "unclear",
+      "visit": "V05",
+      "key": "1",
+      "reply": "Come sometime after lunch, maybe",
+      "question": "",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "Customer: 1",
+        "Confirmation selected. What is the appliance problem, a nearby landmark and your preferred time? Choose 9 am, 11 am, 2 pm or 4 pm. You can reply in Hindi or English.",
+        "Customer: Come sometime after lunch, maybe",
+        "Please clarify problem, landmark, slot. Visit held.",
+        "Queued for human review. No dispatch."
+      ],
+      "details": {
+        "problem": null,
+        "landmark": null,
+        "slot": null
+      },
+      "source": null,
+      "action": "unclear",
+      "reason": "Please clarify problem, landmark, slot. Visit held.",
+      "human": true,
+      "priority": "normal",
+      "dnc": false,
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "handoff"
+      ],
+      "released": []
+    },
+    {
+      "title": "Full slot",
+      "expected": "slot_full",
+      "visit": "V05",
+      "key": "3",
+      "reply": "AC leaks, near Clock Tower, 9 am",
+      "question": "",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "Customer: 3",
+        "Let's check another time. What is the appliance problem, a nearby landmark and your preferred time? Choose 9 am, 11 am, 2 pm or 4 pm. You can reply in Hindi or English.",
+        "Customer: AC leaks, near Clock Tower, 9 am",
+        "09:00 full. Original reservation held. Options to verify: 16:00",
+        "Queued for human review. No dispatch."
+      ],
+      "details": {
+        "problem": "AC leaks",
+        "landmark": "near Clock Tower",
+        "slot": "09:00"
+      },
+      "source": null,
+      "action": "slot_full",
+      "reason": "09:00 full. Original reservation held. Options to verify: 16:00",
+      "human": true,
+      "priority": "normal",
+      "dnc": false,
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "handoff"
+      ],
+      "released": []
+    },
+    {
+      "title": "Urgent",
+      "expected": "urgent",
+      "visit": "V05",
+      "key": "1",
+      "reply": "There is a burning smell from the appliance",
+      "question": "",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "Customer: 1",
+        "Confirmation selected. What is the appliance problem, a nearby landmark and your preferred time? Choose 9 am, 11 am, 2 pm or 4 pm. You can reply in Hindi or English.",
+        "Customer: There is a burning smell from the appliance",
+        "Urgent safety report. Stop using the appliance. Escalating now.",
+        "Queued for human review. No dispatch."
+      ],
+      "details": {},
+      "source": null,
+      "action": "urgent",
+      "reason": "Urgent safety report. Stop using the appliance. Escalating now.",
+      "human": true,
+      "priority": "urgent",
+      "dnc": false,
+      "path": [
+        "calling",
+        "decision",
+        "handoff"
+      ],
+      "released": []
+    },
+    {
+      "title": "Unknown price",
+      "expected": "unknown_faq",
+      "visit": "V05",
+      "key": "1",
+      "reply": "",
+      "question": "How much will the repair cost?",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "Customer: 1",
+        "Confirmation selected. What is the appliance problem, a nearby landmark and your preferred time? Choose 9 am, 11 am, 2 pm or 4 pm. You can reply in Hindi or English.",
+        "Customer: How much will the repair cost?",
+        "I don't have that answer in the FAQ. A person will review your question.",
+        "No verified FAQ answer. Human review required.",
+        "Queued for human review. No dispatch."
+      ],
+      "details": {},
+      "source": null,
+      "action": "unknown_faq",
+      "reason": "No verified FAQ answer. Human review required.",
+      "human": true,
+      "priority": "normal",
+      "dnc": false,
+      "path": [
+        "calling",
+        "detail",
+        "decision",
+        "handoff"
+      ],
+      "released": []
+    },
+    {
+      "title": "Opt out",
+      "expected": "opt_out",
+      "visit": "V05",
+      "key": "1",
+      "reply": "Do not call me again",
+      "question": "",
+      "transcript": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "Customer: 1",
+        "Confirmation selected. What is the appliance problem, a nearby landmark and your preferred time? Choose 9 am, 11 am, 2 pm or 4 pm. You can reply in Hindi or English.",
+        "Customer: Do not call me again",
+        "Calls stopped. A person must review the booking without calling.",
+        "Queued for human review. No dispatch."
+      ],
+      "details": {},
+      "source": null,
+      "action": "opt_out",
+      "reason": "Calls stopped. A person must review the booking without calling.",
+      "human": true,
+      "priority": "normal",
+      "dnc": true,
+      "path": [
+        "calling",
+        "decision",
+        "handoff"
+      ],
+      "released": []
+    }
+  ],
+  "run": "9c6e168d-7e1f-4b88-ae8d-99cc38d3c207",
+  "day": "2026-12-29"
+}

@@ -1,0 +1,183 @@
+{
+  "model": "qwen2.5:7b-instruct-q4_K_M",
+  "runtime": "Ollama on WSL2, GeForce RTX 4060 Laptop GPU",
+  "origin": "Recorded terminal results. The interactive call, eight independent probes, day batch and hosted traces are separate runs.",
+  "interactive": {
+    "visit": "V05",
+    "key": "3",
+    "reply": "Mere cooler se paani leak ho raha hai, City Hospital ke paas, 4 pm",
+    "question": "What is the inspection fee?",
+    "details": {
+      "problem": "cooler se paani leak ho raha hai",
+      "landmark": "City Hospital ke paas",
+      "slot": "16:00"
+    },
+    "action": "rescheduled",
+    "reason": "Moved to 16:00 with Kabir. Slot available.",
+    "human": false,
+    "source": "F01",
+    "path": [
+      "calling",
+      "detail",
+      "decision",
+      "finish"
+    ]
+  },
+  "probe_outcomes": [
+    {
+      "case": "Wrong key",
+      "observed": "invalid_key"
+    },
+    {
+      "case": "No answer",
+      "observed": "no_answer"
+    },
+    {
+      "case": "Changed mind",
+      "observed": "unavailable"
+    },
+    {
+      "case": "Vague time",
+      "observed": "unclear"
+    },
+    {
+      "case": "Full slot",
+      "observed": "slot_full"
+    },
+    {
+      "case": "Urgent",
+      "observed": "urgent"
+    },
+    {
+      "case": "Unknown price",
+      "observed": "unknown_faq"
+    },
+    {
+      "case": "Opt out",
+      "observed": "opt_out"
+    }
+  ],
+  "batch": {
+    "day": "2026-12-29",
+    "run": "bdf51cb7-c173-4306-a511-898b8f7ca7c8",
+    "schedule": [
+      {
+        "tech": "Asha",
+        "slot": "09:00",
+        "visit": "V01",
+        "name": "Ira",
+        "status": "confirmed",
+        "dispatch": true,
+        "reason": "Confirmed for 09:00. All details received."
+      },
+      {
+        "tech": "Asha",
+        "slot": "11:00",
+        "visit": "W1",
+        "name": "Dev",
+        "status": "promoted",
+        "dispatch": true,
+        "reason": "First eligible for released 11:00."
+      },
+      {
+        "tech": "Asha",
+        "slot": "14:00",
+        "visit": "V07",
+        "name": "Aman",
+        "status": "confirmed",
+        "dispatch": true,
+        "reason": "Confirmed for 14:00. All details received."
+      },
+      {
+        "tech": "Asha",
+        "slot": "16:00",
+        "visit": "V10",
+        "name": "Zoya",
+        "status": "confirmed",
+        "dispatch": true,
+        "reason": "Confirmed for 16:00. All details received."
+      },
+      {
+        "tech": "Kabir",
+        "slot": "09:00",
+        "visit": "V02",
+        "name": "Vikram",
+        "status": "confirmed",
+        "dispatch": true,
+        "reason": "Confirmed for 09:00. All details received."
+      },
+      {
+        "tech": "Kabir",
+        "slot": "11:00",
+        "visit": "W3",
+        "name": "Noor",
+        "status": "promoted",
+        "dispatch": true,
+        "reason": "First eligible for released 11:00."
+      },
+      {
+        "tech": "Kabir",
+        "slot": "14:00",
+        "visit": "V08",
+        "name": "Tara",
+        "status": "confirmed",
+        "dispatch": true,
+        "reason": "Confirmed for 14:00. All details received."
+      },
+      {
+        "tech": "Kabir",
+        "slot": "16:00",
+        "visit": "V05",
+        "name": "Neha",
+        "status": "rescheduled",
+        "dispatch": true,
+        "reason": "Moved to 16:00 with Kabir. Slot available."
+      },
+      {
+        "tech": "Meera",
+        "slot": "09:00",
+        "visit": "V03",
+        "name": "Rani",
+        "status": "confirmed",
+        "dispatch": true,
+        "reason": "Confirmed for 09:00. All details received."
+      },
+      {
+        "tech": "Meera",
+        "slot": "11:00",
+        "visit": "V06",
+        "name": "Raj",
+        "status": "urgent",
+        "dispatch": false,
+        "reason": "Urgent safety report. Stop using the appliance. Escalating now."
+      },
+      {
+        "tech": "Meera",
+        "slot": "14:00",
+        "visit": "V09",
+        "name": "Avi",
+        "status": "no_answer",
+        "dispatch": false,
+        "reason": "No answer. Hold the visit for manual follow-up."
+      }
+    ],
+    "handoffs": [
+      {
+        "visit": "V06",
+        "action": "urgent",
+        "reason": "Urgent safety report. Stop using the appliance. Escalating now.",
+        "priority": "urgent"
+      },
+      {
+        "visit": "V09",
+        "action": "no_answer",
+        "reason": "No answer. Hold the visit for manual follow-up.",
+        "priority": "normal"
+      }
+    ]
+  },
+  "traces": {
+    "confirmed": "https://aws.smith.langchain.com/public/fb164e40-76df-44fe-81d7-ed5e5d1d0e6e/r",
+    "injected_timeout": "https://aws.smith.langchain.com/public/c2b078ba-bf97-4078-9a3b-f901180b0dad/r"
+  }
+}

@@ -1,0 +1,10 @@
+{"input": "AC is leaking, near City Park, 9 am", "output": {"problem": "AC is leaking", "landmark": "near City Park", "slot": "09:00"}}
+{"input": "फ्रिज ठंडा नहीं करता, मंदिर के पास, सुबह 9 बजे", "output": {"problem": "फ्रिज ठंडा नहीं करता", "landmark": "मंदिर के पास", "slot": "09:00"}}
+{"input": "Washer is noisy, by Green School, 09:00", "output": {"problem": "Washer is noisy", "landmark": "by Green School", "slot": "09:00"}}
+{"input": "Cooler leaks, near Lake Gate, 4 pm", "output": {"problem": "Cooler leaks", "landmark": "near Lake Gate", "slot": "16:00"}}
+{"input": "Oven not heating, near Library, 2 pm", "output": {"problem": "Oven not heating", "landmark": "near Library", "slot": "14:00"}}
+{"input": "पंखा बंद है, बाजार के पास, दोपहर 2 बजे", "output": {"problem": "पंखा बंद है", "landmark": "बाजार के पास", "slot": "14:00"}}
+{"input": "AC not cooling, near Town Hall, 4 pm", "output": {"problem": "AC not cooling", "landmark": "near Town Hall", "slot": "16:00"}}
+{"input": "गीजर बंद है, स्कूल के पास, सुबह 11 बजे", "output": {"problem": "गीजर बंद है", "landmark": "स्कूल के पास", "slot": "11:00"}}
+{"input": "Cooler leaks, near Main Gate, maybe after lunch", "output": {"problem": "Cooler leaks", "landmark": "near Main Gate", "slot": null}}
+{"input": "फ्रिज खराब है, शाम 4 बजे", "output": {"problem": "फ्रिज खराब है", "landmark": null, "slot": "16:00"}}

@@ -1,0 +1,63 @@
+{
+  "origin": "local LangChain collector, no hosted URL",
+  "run_id": "01a2b8fd-085b-7323-bc8b-42805bfc0b8d",
+  "start": "2026-12-27T19:32:00.219441+00:00",
+  "end": "2026-12-27T19:32:00.233681+00:00",
+  "completed_nodes": [
+    "calling",
+    "detail",
+    "decision",
+    "finish"
+  ],
+  "input": {
+    "visit": "V01",
+    "key": "1",
+    "reply": "AC leaks, near City Park, 9 am",
+    "question": "",
+    "roster": {
+      "V01": [
+        "Asha",
+        "09:00"
+      ],
+      "V02": [
+        "Kabir",
+        "09:00"
+      ],
+      "V03": [
+        "Meera",
+        "09:00"
+      ],
+      "V04": [
+        "Asha",
+        "11:00"
+      ],
+      "V05": [
+        "Kabir",
+        "11:00"
+      ],
+      "V06": [
+        "Meera",
+        "11:00"
+      ],
+      "V07": [
+        "Asha",
+        "14:00"
+      ],
+      "V08": [
+        "Kabir",
+        "14:00"
+      ],
+      "V09": [
+        "Meera",
+        "14:00"
+      ],
+      "V10": [
+        "Asha",
+        "16:00"
+      ]
+    },
+    "simulate_failure": false
+  },
+  "error": null,
+  "action": "confirmed"
+}
